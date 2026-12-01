@@ -80,3 +80,8 @@ submission2..6.csv         one file per iteration
 - Next things I want to try: cross validation with repeated folds to tighten the error
   bars, and dropping the imputation in favour of a model that handles missing values
   natively.
+
+
+## Overview
+
+Clean, structured implementation and documentation.
